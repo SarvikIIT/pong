@@ -1,0 +1,14 @@
+# libvorbisenc pkg-config source file
+
+prefix=C:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/install/x64-debug
+exec_prefix=C:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/install/x64-debug/bin
+libdir=C:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/install/x64-debug/lib
+includedir=C:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/install/x64-debug/include
+
+Name: vorbisenc
+Description: vorbisenc is a library that provides a convenient API for setting up an encoding environment using libvorbis
+Version: 1.3.7
+Requires.private: vorbis
+Conflicts:
+Libs: -L${libdir} -lvorbisenc
+Cflags: -I${includedir}

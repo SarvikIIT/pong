@@ -1,5 +1,7 @@
 # Prerequisites
 *.d
+*.github
+*.vs
 
 # Compiled Object files
 *.slo
