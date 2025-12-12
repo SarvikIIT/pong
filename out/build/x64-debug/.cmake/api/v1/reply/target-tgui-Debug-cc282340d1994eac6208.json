@@ -308,11 +308,11 @@
 		},
 		{
 			"backtrace" : 5,
-			"id" : "freetype::@d06f9f5ffc3cc0b4bd77"
+			"id" : "sfml-graphics::@98af38147d5fa7e70f61"
 		},
 		{
 			"backtrace" : 5,
-			"id" : "sfml-graphics::@98af38147d5fa7e70f61"
+			"id" : "freetype::@d06f9f5ffc3cc0b4bd77"
 		}
 	],
 	"id" : "tgui::@7ff40f00f554a102e291",
