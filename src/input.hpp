@@ -14,6 +14,14 @@ public:
             p.move(p.speed * deltaTime);
         }
     }
+    static void handleRight(Paddle& p, float deltaTime) {
+        if (sf::Keyboard::isKeyPressed(sf::Keyboard::Key::Up)) {
+            p.move(-p.speed * deltaTime);
+        }
+        if (sf::Keyboard::isKeyPressed(sf::Keyboard::Key::Down)) {
+            p.move(p.speed * deltaTime);
+        }
+	}
 };
 
 #endif

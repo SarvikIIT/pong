@@ -332,6 +332,10 @@ FETCHCONTENT_SOURCE_DIR_OGG:PATH=
 FETCHCONTENT_SOURCE_DIR_SFML:PATH=
 
 //When not empty, overrides where to find pre-populated content
+// for TGUI
+FETCHCONTENT_SOURCE_DIR_TGUI:PATH=
+
+//When not empty, overrides where to find pre-populated content
 // for vorbis
 FETCHCONTENT_SOURCE_DIR_VORBIS:PATH=
 
@@ -349,6 +353,9 @@ FETCHCONTENT_UPDATES_DISCONNECTED_OGG:BOOL=OFF
 
 //Enables UPDATE_DISCONNECTED behavior just for population of SFML
 FETCHCONTENT_UPDATES_DISCONNECTED_SFML:BOOL=OFF
+
+//Enables UPDATE_DISCONNECTED behavior just for population of TGUI
+FETCHCONTENT_UPDATES_DISCONNECTED_TGUI:BOOL=OFF
 
 //Enables UPDATE_DISCONNECTED behavior just for population of vorbis
 FETCHCONTENT_UPDATES_DISCONNECTED_VORBIS:BOOL=OFF
@@ -448,6 +455,52 @@ SFML_USE_SYSTEM_DEPS:BOOL=OFF
 
 //Treat compiler warnings as errors
 SFML_WARNINGS_AS_ERRORS:BOOL=OFF
+
+//Select a backend for rendering or select Custom to use multiple
+// or no backends
+TGUI_BACKEND:STRING=SFML_GRAPHICS
+
+//Value Computed by CMake
+TGUI_BINARY_DIR:STATIC=C:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build
+
+//ON to build TGUI as a c++20 module that can be used as alternative
+// to using header files
+TGUI_BUILD_CXX20_MODULE:BOOL=OFF
+
+//TRUE to generate the API documentation, FALSE to ignore it
+TGUI_BUILD_DOC:BOOL=OFF
+
+//TRUE to build the TGUI examples, FALSE to ignore them
+TGUI_BUILD_EXAMPLES:BOOL=OFF
+
+//TRUE to build the GUI Builder
+TGUI_BUILD_GUI_BUILDER:BOOL=ON
+
+//TRUE to build the TGUI tests
+TGUI_BUILD_TESTS:BOOL=OFF
+
+//C++ standard version to build TGUI with. Possible values: 14,
+// 17, 20 or 23. Projects using TGUI must use a c++ version equal
+// or higher to this
+TGUI_CXX_STANDARD:STRING=14
+
+//True to generate PDB debug symbols, FALSE otherwise.
+TGUI_GENERATE_PDB:BOOL=ON
+
+//Value Computed by CMake
+TGUI_IS_TOP_LEVEL:STATIC=OFF
+
+//Prefix installation path for miscellaneous files
+TGUI_MISC_INSTALL_PREFIX:PATH=.
+
+//Value Computed by CMake
+TGUI_SOURCE_DIR:STATIC=C:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-src
+
+//TRUE to statically link to the standard libraries, FALSE to use
+// the standard libraries as DLLs. This is NOT the option that
+// you need to build TGUI statically, for that you just need to
+// set TGUI_SHARED_LIBS to FALSE.
+TGUI_USE_STATIC_STD_LIBS:BOOL=OFF
 
 //Use any assembly optimization routines
 WITH_ASM:BOOL=ON
@@ -622,7 +675,7 @@ CMAKE_MODULE_LINKER_FLAGS_RELWITHDEBINFO-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_MT
 CMAKE_MT-ADVANCED:INTERNAL=1
 //number of local generators
-CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=17
+CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=20
 //Platform information initialized
 CMAKE_PLATFORM_INFO_INITIALIZED:INTERNAL=1
 //noop for ranlib
@@ -796,6 +849,14 @@ PKG_CONFIG_ARGN-ADVANCED:INTERNAL=1
 PKG_CONFIG_EXECUTABLE-ADVANCED:INTERNAL=1
 //CHECK_TYPE_SIZE: sizeof(short)
 SHORT_SIZE:INTERNAL=2
+//STRINGS property for variable: TGUI_BACKEND
+TGUI_BACKEND-STRINGS:INTERNAL=Custom;SFML_GRAPHICS;SFML_OPENGL3;SDL_GPU;SDL_RENDERER;SDL_OPENGL3;SDL_TTF_OPENGL3;GLFW_OPENGL3;RAYLIB
+//ADVANCED property for variable: TGUI_BUILD_CXX20_MODULE
+TGUI_BUILD_CXX20_MODULE-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: TGUI_MISC_INSTALL_PREFIX
+TGUI_MISC_INSTALL_PREFIX-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: TGUI_USE_STATIC_STD_LIBS
+TGUI_USE_STATIC_STD_LIBS-ADVANCED:INTERNAL=1
 //CHECK_TYPE_SIZE: sizeof(uint16_t)
 UINT16_SIZE:INTERNAL=2
 //CHECK_TYPE_SIZE: sizeof(uint32_t)

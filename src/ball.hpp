@@ -23,6 +23,12 @@ public:
 		speedY = -speedY;
 	}
 	void collideWithPaddle() {
+		speedX = -speedX*1.05;
+		speedY = speedY * 1.05;
+		if (speedX > 1500.0f) speedX = (speedX > 0) ? 1500.0f : -1500.0f;
+		if (speedY > 1500.0f) speedY = (speedY > 0) ? 1500.0f : -1500.0f;
+	}
+	void ReverseX() {
 		speedX = -speedX;
 	}
 };

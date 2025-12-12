@@ -47,12 +47,12 @@ cmake_ninja_workdir = C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-
 #############################################
 # Order-only phony target for main
 
-build cmake_object_order_depends_target_main: phony || cmake_object_order_depends_target_freetype cmake_object_order_depends_target_sfml-graphics cmake_object_order_depends_target_sfml-system cmake_object_order_depends_target_sfml-window
+build cmake_object_order_depends_target_main: phony || cmake_object_order_depends_target_freetype cmake_object_order_depends_target_sfml-graphics cmake_object_order_depends_target_sfml-system cmake_object_order_depends_target_sfml-window cmake_object_order_depends_target_tgui
 
 build CMakeFiles\main.dir\src\main.cpp.obj: CXX_COMPILER__main_unscanned_Debug C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\src\main.cpp || cmake_object_order_depends_target_main
-  DEFINES = -DSFML_STATIC
+  DEFINES = -DSFML_STATIC -DTGUI_STATIC
   FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi
-  INCLUDES = -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\sfml-src\include -external:W0
+  INCLUDES = -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\sfml-src\include -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\include -external:W0
   OBJECT_DIR = CMakeFiles\main.dir
   OBJECT_FILE_DIR = CMakeFiles\main.dir\src
   TARGET_COMPILE_PDB = CMakeFiles\main.dir\
@@ -66,10 +66,10 @@ build CMakeFiles\main.dir\src\main.cpp.obj: CXX_COMPILER__main_unscanned_Debug C
 #############################################
 # Link the executable bin\main.exe
 
-build bin\main.exe: CXX_EXECUTABLE_LINKER__main_Debug CMakeFiles\main.dir\src\main.cpp.obj | _deps\sfml-build\lib\sfml-graphics-s-d.lib _deps\sfml-build\lib\sfml-window-s-d.lib _deps\sfml-build\lib\sfml-system-s-d.lib _deps\sfml-build\lib\freetyped.lib || _deps\sfml-build\lib\freetyped.lib _deps\sfml-build\lib\sfml-graphics-s-d.lib _deps\sfml-build\lib\sfml-system-s-d.lib _deps\sfml-build\lib\sfml-window-s-d.lib
+build bin\main.exe: CXX_EXECUTABLE_LINKER__main_Debug CMakeFiles\main.dir\src\main.cpp.obj | _deps\sfml-build\lib\sfml-graphics-s-d.lib _deps\tgui-build\lib\tgui-s-d.lib _deps\sfml-build\lib\sfml-graphics-s-d.lib _deps\sfml-build\lib\sfml-window-s-d.lib _deps\sfml-build\lib\sfml-system-s-d.lib _deps\sfml-build\lib\freetyped.lib || _deps\sfml-build\lib\freetyped.lib _deps\sfml-build\lib\sfml-graphics-s-d.lib _deps\sfml-build\lib\sfml-system-s-d.lib _deps\sfml-build\lib\sfml-window-s-d.lib _deps\tgui-build\lib\tgui-s-d.lib
   FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -MDd -Zi
   LINK_FLAGS = /machine:x64 /debug /INCREMENTAL /subsystem:console
-  LINK_LIBRARIES = _deps\sfml-build\lib\sfml-graphics-s-d.lib  _deps\sfml-build\lib\sfml-window-s-d.lib  _deps\sfml-build\lib\sfml-system-s-d.lib  opengl32.lib  winmm.lib  gdi32.lib  _deps\sfml-build\lib\freetyped.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib
+  LINK_LIBRARIES = _deps\sfml-build\lib\sfml-graphics-s-d.lib  _deps\tgui-build\lib\tgui-s-d.lib  _deps\sfml-build\lib\sfml-graphics-s-d.lib  _deps\sfml-build\lib\sfml-window-s-d.lib  _deps\sfml-build\lib\sfml-system-s-d.lib  opengl32.lib  winmm.lib  gdi32.lib  _deps\sfml-build\lib\freetyped.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib
   OBJECT_DIR = CMakeFiles\main.dir
   POST_BUILD = cd .
   PRE_LINK = cd .
@@ -3592,6 +3592,629 @@ build _deps\vorbis-build\lib\CMakeFiles\install\local.util: CUSTOM_COMMAND _deps
 build _deps\vorbis-build\lib\install\local: phony _deps\vorbis-build\lib\CMakeFiles\install\local.util
 
 # =============================================================================
+# Write statements declared in CMakeLists.txt:
+# C:/Users/sarvi/OneDrive/Desktop/Quant/Pong/CMakeLists.txt
+# =============================================================================
+
+
+#############################################
+# Utility command for package
+
+build _deps\tgui-build\CMakeFiles\package.util: CUSTOM_COMMAND _deps\tgui-build\all
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug && "C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cpack.exe" --config ./CPackConfig.cmake"
+  DESC = Run CPack packaging tool...
+  pool = console
+  restat = 1
+
+build _deps\tgui-build\package: phony _deps\tgui-build\CMakeFiles\package.util
+
+
+#############################################
+# Utility command for package_source
+
+build _deps\tgui-build\CMakeFiles\package_source.util: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug && "C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cpack.exe" --config ./CPackSourceConfig.cmake C:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/CPackSourceConfig.cmake"
+  DESC = Run CPack packaging tool for source...
+  pool = console
+  restat = 1
+
+build _deps\tgui-build\package_source: phony _deps\tgui-build\CMakeFiles\package_source.util
+
+
+#############################################
+# Utility command for edit_cache
+
+build _deps\tgui-build\CMakeFiles\edit_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build && "C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo "No interactive CMake dialog available.""
+  DESC = No interactive CMake dialog available...
+  restat = 1
+
+build _deps\tgui-build\edit_cache: phony _deps\tgui-build\CMakeFiles\edit_cache.util
+
+
+#############################################
+# Utility command for rebuild_cache
+
+build _deps\tgui-build\CMakeFiles\rebuild_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build && "C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" --regenerate-during-build -SC:\Users\sarvi\OneDrive\Desktop\Quant\Pong -BC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug"
+  DESC = Running CMake to regenerate build system...
+  pool = console
+  restat = 1
+
+build _deps\tgui-build\rebuild_cache: phony _deps\tgui-build\CMakeFiles\rebuild_cache.util
+
+
+#############################################
+# Utility command for list_install_components
+
+build _deps\tgui-build\list_install_components: phony
+
+
+#############################################
+# Utility command for install
+
+build _deps\tgui-build\CMakeFiles\install.util: CUSTOM_COMMAND _deps\tgui-build\all
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build && "C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -P cmake_install.cmake"
+  DESC = Install the project...
+  pool = console
+  restat = 1
+
+build _deps\tgui-build\install: phony _deps\tgui-build\CMakeFiles\install.util
+
+
+#############################################
+# Utility command for install/local
+
+build _deps\tgui-build\CMakeFiles\install\local.util: CUSTOM_COMMAND _deps\tgui-build\all
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build && "C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake"
+  DESC = Installing only the local directory...
+  pool = console
+  restat = 1
+
+build _deps\tgui-build\install\local: phony _deps\tgui-build\CMakeFiles\install\local.util
+
+# =============================================================================
+# Write statements declared in CMakeLists.txt:
+# C:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-src/CMakeLists.txt
+# =============================================================================
+
+# =============================================================================
+# Object build statements for STATIC_LIBRARY target tgui
+
+
+#############################################
+# Order-only phony target for tgui
+
+build cmake_object_order_depends_target_tgui: phony || cmake_object_order_depends_target_freetype cmake_object_order_depends_target_sfml-graphics cmake_object_order_depends_target_sfml-system cmake_object_order_depends_target_sfml-window
+
+build _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.cxx.obj: CXX_COMPILER__tgui_unscanned_Debug C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.cxx | _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.hxx || cmake_object_order_depends_target_tgui
+  DEFINES = -DSFML_STATIC -DTGUI_STATIC
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi /W4 /permissive- /YcC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx /FpC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/./cmake_pch.cxx.pch /FIC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx
+  INCLUDES = -IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\include -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\sfml-src\include -external:W0
+  OBJECT_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir
+  OBJECT_FILE_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir
+  TARGET_COMPILE_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+  TARGET_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+
+
+#############################################
+# Additional output files.
+
+build _deps\tgui-build\src\CMakeFiles\tgui.dir\.\cmake_pch.cxx.pch: phony _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.cxx.obj
+
+build _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_WINDOW_BACKEND_SFML_cxx.cxx.obj: CXX_COMPILER__tgui_unscanned_Debug C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_WINDOW_BACKEND_SFML_cxx.cxx | _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.hxx _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.cxx.pch || cmake_object_order_depends_target_tgui
+  DEFINES = -DSFML_STATIC -DTGUI_STATIC
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi /W4 /permissive- /YuC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx /FpC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/./cmake_pch.cxx.pch /FIC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx
+  INCLUDES = -IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\include -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\sfml-src\include -external:W0
+  OBJECT_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir
+  OBJECT_FILE_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity
+  TARGET_COMPILE_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+  TARGET_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+
+build _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-25_cxx.cxx.obj: CXX_COMPILER__tgui_unscanned_Debug C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-25_cxx.cxx | _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.hxx _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.cxx.pch || cmake_object_order_depends_target_tgui
+  DEFINES = -DSFML_STATIC -DTGUI_STATIC
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi /W4 /permissive- /YuC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx /FpC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/./cmake_pch.cxx.pch /FIC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx
+  INCLUDES = -IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\include -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\sfml-src\include -external:W0
+  OBJECT_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir
+  OBJECT_FILE_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity
+  TARGET_COMPILE_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+  TARGET_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+
+build _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-24_cxx.cxx.obj: CXX_COMPILER__tgui_unscanned_Debug C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-24_cxx.cxx | _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.hxx _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.cxx.pch || cmake_object_order_depends_target_tgui
+  DEFINES = -DSFML_STATIC -DTGUI_STATIC
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi /W4 /permissive- /YuC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx /FpC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/./cmake_pch.cxx.pch /FIC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx
+  INCLUDES = -IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\include -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\sfml-src\include -external:W0
+  OBJECT_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir
+  OBJECT_FILE_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity
+  TARGET_COMPILE_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+  TARGET_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+
+build _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-23_cxx.cxx.obj: CXX_COMPILER__tgui_unscanned_Debug C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-23_cxx.cxx | _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.hxx _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.cxx.pch || cmake_object_order_depends_target_tgui
+  DEFINES = -DSFML_STATIC -DTGUI_STATIC
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi /W4 /permissive- /YuC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx /FpC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/./cmake_pch.cxx.pch /FIC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx
+  INCLUDES = -IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\include -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\sfml-src\include -external:W0
+  OBJECT_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir
+  OBJECT_FILE_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity
+  TARGET_COMPILE_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+  TARGET_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+
+build _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-22_cxx.cxx.obj: CXX_COMPILER__tgui_unscanned_Debug C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-22_cxx.cxx | _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.hxx _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.cxx.pch || cmake_object_order_depends_target_tgui
+  DEFINES = -DSFML_STATIC -DTGUI_STATIC
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi /W4 /permissive- /YuC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx /FpC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/./cmake_pch.cxx.pch /FIC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx
+  INCLUDES = -IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\include -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\sfml-src\include -external:W0
+  OBJECT_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir
+  OBJECT_FILE_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity
+  TARGET_COMPILE_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+  TARGET_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+
+build _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-21_cxx.cxx.obj: CXX_COMPILER__tgui_unscanned_Debug C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-21_cxx.cxx | _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.hxx _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.cxx.pch || cmake_object_order_depends_target_tgui
+  DEFINES = -DSFML_STATIC -DTGUI_STATIC
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi /W4 /permissive- /YuC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx /FpC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/./cmake_pch.cxx.pch /FIC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx
+  INCLUDES = -IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\include -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\sfml-src\include -external:W0
+  OBJECT_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir
+  OBJECT_FILE_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity
+  TARGET_COMPILE_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+  TARGET_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+
+build _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-20_cxx.cxx.obj: CXX_COMPILER__tgui_unscanned_Debug C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-20_cxx.cxx | _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.hxx _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.cxx.pch || cmake_object_order_depends_target_tgui
+  DEFINES = -DSFML_STATIC -DTGUI_STATIC
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi /W4 /permissive- /YuC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx /FpC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/./cmake_pch.cxx.pch /FIC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx
+  INCLUDES = -IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\include -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\sfml-src\include -external:W0
+  OBJECT_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir
+  OBJECT_FILE_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity
+  TARGET_COMPILE_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+  TARGET_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+
+build _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-19_cxx.cxx.obj: CXX_COMPILER__tgui_unscanned_Debug C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-19_cxx.cxx | _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.hxx _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.cxx.pch || cmake_object_order_depends_target_tgui
+  DEFINES = -DSFML_STATIC -DTGUI_STATIC
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi /W4 /permissive- /YuC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx /FpC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/./cmake_pch.cxx.pch /FIC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx
+  INCLUDES = -IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\include -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\sfml-src\include -external:W0
+  OBJECT_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir
+  OBJECT_FILE_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity
+  TARGET_COMPILE_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+  TARGET_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+
+build _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-18_cxx.cxx.obj: CXX_COMPILER__tgui_unscanned_Debug C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-18_cxx.cxx | _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.hxx _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.cxx.pch || cmake_object_order_depends_target_tgui
+  DEFINES = -DSFML_STATIC -DTGUI_STATIC
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi /W4 /permissive- /YuC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx /FpC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/./cmake_pch.cxx.pch /FIC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx
+  INCLUDES = -IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\include -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\sfml-src\include -external:W0
+  OBJECT_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir
+  OBJECT_FILE_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity
+  TARGET_COMPILE_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+  TARGET_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+
+build _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-17_cxx.cxx.obj: CXX_COMPILER__tgui_unscanned_Debug C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-17_cxx.cxx | _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.hxx _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.cxx.pch || cmake_object_order_depends_target_tgui
+  DEFINES = -DSFML_STATIC -DTGUI_STATIC
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi /W4 /permissive- /YuC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx /FpC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/./cmake_pch.cxx.pch /FIC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx
+  INCLUDES = -IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\include -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\sfml-src\include -external:W0
+  OBJECT_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir
+  OBJECT_FILE_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity
+  TARGET_COMPILE_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+  TARGET_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+
+build _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-16_cxx.cxx.obj: CXX_COMPILER__tgui_unscanned_Debug C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-16_cxx.cxx | _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.hxx _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.cxx.pch || cmake_object_order_depends_target_tgui
+  DEFINES = -DSFML_STATIC -DTGUI_STATIC
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi /W4 /permissive- /YuC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx /FpC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/./cmake_pch.cxx.pch /FIC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx
+  INCLUDES = -IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\include -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\sfml-src\include -external:W0
+  OBJECT_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir
+  OBJECT_FILE_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity
+  TARGET_COMPILE_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+  TARGET_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+
+build _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-15_cxx.cxx.obj: CXX_COMPILER__tgui_unscanned_Debug C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-15_cxx.cxx | _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.hxx _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.cxx.pch || cmake_object_order_depends_target_tgui
+  DEFINES = -DSFML_STATIC -DTGUI_STATIC
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi /W4 /permissive- /YuC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx /FpC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/./cmake_pch.cxx.pch /FIC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx
+  INCLUDES = -IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\include -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\sfml-src\include -external:W0
+  OBJECT_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir
+  OBJECT_FILE_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity
+  TARGET_COMPILE_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+  TARGET_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+
+build _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-14_cxx.cxx.obj: CXX_COMPILER__tgui_unscanned_Debug C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-14_cxx.cxx | _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.hxx _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.cxx.pch || cmake_object_order_depends_target_tgui
+  DEFINES = -DSFML_STATIC -DTGUI_STATIC
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi /W4 /permissive- /YuC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx /FpC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/./cmake_pch.cxx.pch /FIC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx
+  INCLUDES = -IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\include -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\sfml-src\include -external:W0
+  OBJECT_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir
+  OBJECT_FILE_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity
+  TARGET_COMPILE_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+  TARGET_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+
+build _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-13_cxx.cxx.obj: CXX_COMPILER__tgui_unscanned_Debug C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-13_cxx.cxx | _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.hxx _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.cxx.pch || cmake_object_order_depends_target_tgui
+  DEFINES = -DSFML_STATIC -DTGUI_STATIC
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi /W4 /permissive- /YuC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx /FpC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/./cmake_pch.cxx.pch /FIC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx
+  INCLUDES = -IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\include -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\sfml-src\include -external:W0
+  OBJECT_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir
+  OBJECT_FILE_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity
+  TARGET_COMPILE_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+  TARGET_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+
+build _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-12_cxx.cxx.obj: CXX_COMPILER__tgui_unscanned_Debug C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-12_cxx.cxx | _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.hxx _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.cxx.pch || cmake_object_order_depends_target_tgui
+  DEFINES = -DSFML_STATIC -DTGUI_STATIC
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi /W4 /permissive- /YuC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx /FpC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/./cmake_pch.cxx.pch /FIC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx
+  INCLUDES = -IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\include -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\sfml-src\include -external:W0
+  OBJECT_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir
+  OBJECT_FILE_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity
+  TARGET_COMPILE_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+  TARGET_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+
+build _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-11_cxx.cxx.obj: CXX_COMPILER__tgui_unscanned_Debug C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-11_cxx.cxx | _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.hxx _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.cxx.pch || cmake_object_order_depends_target_tgui
+  DEFINES = -DSFML_STATIC -DTGUI_STATIC
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi /W4 /permissive- /YuC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx /FpC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/./cmake_pch.cxx.pch /FIC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx
+  INCLUDES = -IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\include -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\sfml-src\include -external:W0
+  OBJECT_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir
+  OBJECT_FILE_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity
+  TARGET_COMPILE_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+  TARGET_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+
+build _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-10_cxx.cxx.obj: CXX_COMPILER__tgui_unscanned_Debug C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-10_cxx.cxx | _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.hxx _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.cxx.pch || cmake_object_order_depends_target_tgui
+  DEFINES = -DSFML_STATIC -DTGUI_STATIC
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi /W4 /permissive- /YuC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx /FpC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/./cmake_pch.cxx.pch /FIC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx
+  INCLUDES = -IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\include -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\sfml-src\include -external:W0
+  OBJECT_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir
+  OBJECT_FILE_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity
+  TARGET_COMPILE_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+  TARGET_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+
+build _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-9_cxx.cxx.obj: CXX_COMPILER__tgui_unscanned_Debug C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-9_cxx.cxx | _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.hxx _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.cxx.pch || cmake_object_order_depends_target_tgui
+  DEFINES = -DSFML_STATIC -DTGUI_STATIC
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi /W4 /permissive- /YuC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx /FpC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/./cmake_pch.cxx.pch /FIC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx
+  INCLUDES = -IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\include -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\sfml-src\include -external:W0
+  OBJECT_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir
+  OBJECT_FILE_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity
+  TARGET_COMPILE_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+  TARGET_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+
+build _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-8_cxx.cxx.obj: CXX_COMPILER__tgui_unscanned_Debug C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-8_cxx.cxx | _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.hxx _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.cxx.pch || cmake_object_order_depends_target_tgui
+  DEFINES = -DSFML_STATIC -DTGUI_STATIC
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi /W4 /permissive- /YuC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx /FpC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/./cmake_pch.cxx.pch /FIC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx
+  INCLUDES = -IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\include -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\sfml-src\include -external:W0
+  OBJECT_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir
+  OBJECT_FILE_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity
+  TARGET_COMPILE_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+  TARGET_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+
+build _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_RENDERER_BACKEND_SFML_GRAPHICS_cxx.cxx.obj: CXX_COMPILER__tgui_unscanned_Debug C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_RENDERER_BACKEND_SFML_GRAPHICS_cxx.cxx | _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.hxx _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.cxx.pch || cmake_object_order_depends_target_tgui
+  DEFINES = -DSFML_STATIC -DTGUI_STATIC
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi /W4 /permissive- /YuC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx /FpC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/./cmake_pch.cxx.pch /FIC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx
+  INCLUDES = -IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\include -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\sfml-src\include -external:W0
+  OBJECT_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir
+  OBJECT_FILE_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity
+  TARGET_COMPILE_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+  TARGET_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+
+build _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-7_cxx.cxx.obj: CXX_COMPILER__tgui_unscanned_Debug C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-7_cxx.cxx | _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.hxx _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.cxx.pch || cmake_object_order_depends_target_tgui
+  DEFINES = -DSFML_STATIC -DTGUI_STATIC
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi /W4 /permissive- /YuC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx /FpC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/./cmake_pch.cxx.pch /FIC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx
+  INCLUDES = -IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\include -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\sfml-src\include -external:W0
+  OBJECT_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir
+  OBJECT_FILE_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity
+  TARGET_COMPILE_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+  TARGET_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+
+build _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-6_cxx.cxx.obj: CXX_COMPILER__tgui_unscanned_Debug C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-6_cxx.cxx | _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.hxx _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.cxx.pch || cmake_object_order_depends_target_tgui
+  DEFINES = -DSFML_STATIC -DTGUI_STATIC
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi /W4 /permissive- /YuC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx /FpC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/./cmake_pch.cxx.pch /FIC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx
+  INCLUDES = -IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\include -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\sfml-src\include -external:W0
+  OBJECT_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir
+  OBJECT_FILE_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity
+  TARGET_COMPILE_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+  TARGET_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+
+build _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-5_cxx.cxx.obj: CXX_COMPILER__tgui_unscanned_Debug C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-5_cxx.cxx | _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.hxx _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.cxx.pch || cmake_object_order_depends_target_tgui
+  DEFINES = -DSFML_STATIC -DTGUI_STATIC
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi /W4 /permissive- /YuC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx /FpC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/./cmake_pch.cxx.pch /FIC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx
+  INCLUDES = -IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\include -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\sfml-src\include -external:W0
+  OBJECT_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir
+  OBJECT_FILE_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity
+  TARGET_COMPILE_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+  TARGET_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+
+build _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-4_cxx.cxx.obj: CXX_COMPILER__tgui_unscanned_Debug C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-4_cxx.cxx | _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.hxx _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.cxx.pch || cmake_object_order_depends_target_tgui
+  DEFINES = -DSFML_STATIC -DTGUI_STATIC
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi /W4 /permissive- /YuC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx /FpC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/./cmake_pch.cxx.pch /FIC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx
+  INCLUDES = -IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\include -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\sfml-src\include -external:W0
+  OBJECT_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir
+  OBJECT_FILE_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity
+  TARGET_COMPILE_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+  TARGET_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+
+build _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-3_cxx.cxx.obj: CXX_COMPILER__tgui_unscanned_Debug C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-3_cxx.cxx | _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.hxx _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.cxx.pch || cmake_object_order_depends_target_tgui
+  DEFINES = -DSFML_STATIC -DTGUI_STATIC
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi /W4 /permissive- /YuC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx /FpC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/./cmake_pch.cxx.pch /FIC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx
+  INCLUDES = -IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\include -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\sfml-src\include -external:W0
+  OBJECT_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir
+  OBJECT_FILE_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity
+  TARGET_COMPILE_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+  TARGET_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+
+build _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-2_cxx.cxx.obj: CXX_COMPILER__tgui_unscanned_Debug C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-2_cxx.cxx | _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.hxx _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.cxx.pch || cmake_object_order_depends_target_tgui
+  DEFINES = -DSFML_STATIC -DTGUI_STATIC
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi /W4 /permissive- /YuC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx /FpC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/./cmake_pch.cxx.pch /FIC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx
+  INCLUDES = -IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\include -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\sfml-src\include -external:W0
+  OBJECT_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir
+  OBJECT_FILE_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity
+  TARGET_COMPILE_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+  TARGET_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+
+build _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-1_cxx.cxx.obj: CXX_COMPILER__tgui_unscanned_Debug C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-1_cxx.cxx | _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.hxx _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.cxx.pch || cmake_object_order_depends_target_tgui
+  DEFINES = -DSFML_STATIC -DTGUI_STATIC
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi /W4 /permissive- /YuC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx /FpC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/./cmake_pch.cxx.pch /FIC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx
+  INCLUDES = -IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\include -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\sfml-src\include -external:W0
+  OBJECT_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir
+  OBJECT_FILE_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity
+  TARGET_COMPILE_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+  TARGET_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+
+build _deps\tgui-build\src\CMakeFiles\tgui.dir\FileDialogIconLoaderWindows.cpp.obj: CXX_COMPILER__tgui_unscanned_Debug C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\src\FileDialogIconLoaderWindows.cpp | _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.hxx _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.cxx.pch || cmake_object_order_depends_target_tgui
+  DEFINES = -DSFML_STATIC -DTGUI_STATIC
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi /W4 /permissive- /YuC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx /FpC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/./cmake_pch.cxx.pch /FIC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx
+  INCLUDES = -IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\include -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\sfml-src\include -external:W0
+  OBJECT_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir
+  OBJECT_FILE_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir
+  TARGET_COMPILE_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+  TARGET_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+
+build _deps\tgui-build\src\CMakeFiles\tgui.dir\DefaultBackendWindow.cpp.obj: CXX_COMPILER__tgui_unscanned_Debug C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\src\DefaultBackendWindow.cpp | _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.hxx _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.cxx.pch || cmake_object_order_depends_target_tgui
+  DEFINES = -DSFML_STATIC -DTGUI_STATIC
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi /W4 /permissive- /YuC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx /FpC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/./cmake_pch.cxx.pch /FIC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx
+  INCLUDES = -IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\include -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\sfml-src\include -external:W0
+  OBJECT_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir
+  OBJECT_FILE_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir
+  TARGET_COMPILE_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+  TARGET_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+
+build _deps\tgui-build\src\CMakeFiles\tgui.dir\Backend\Font\SFML-Graphics\BackendFontSFML.cpp.obj: CXX_COMPILER__tgui_unscanned_Debug C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\src\Backend\Font\SFML-Graphics\BackendFontSFML.cpp | _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.hxx _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.cxx.pch || cmake_object_order_depends_target_tgui
+  DEFINES = -DSFML_STATIC -DTGUI_STATIC
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi /W4 /permissive- /YuC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx /FpC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/./cmake_pch.cxx.pch /FIC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx
+  INCLUDES = -IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\include -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\sfml-src\include -external:W0
+  OBJECT_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir
+  OBJECT_FILE_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir\Backend\Font\SFML-Graphics
+  TARGET_COMPILE_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+  TARGET_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+
+build _deps\tgui-build\src\CMakeFiles\tgui.dir\Backend\SFML-Graphics.cpp.obj: CXX_COMPILER__tgui_unscanned_Debug C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\src\Backend\SFML-Graphics.cpp | _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.hxx _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.cxx.pch || cmake_object_order_depends_target_tgui
+  DEFINES = -DSFML_STATIC -DTGUI_STATIC
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi /W4 /permissive- /YuC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx /FpC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/./cmake_pch.cxx.pch /FIC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx
+  INCLUDES = -IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\include -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\sfml-src\include -external:W0
+  OBJECT_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir
+  OBJECT_FILE_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir\Backend
+  TARGET_COMPILE_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+  TARGET_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+
+
+# =============================================================================
+# Link build statements for STATIC_LIBRARY target tgui
+
+
+#############################################
+# Link the static library _deps\tgui-build\lib\tgui-s-d.lib
+
+build _deps\tgui-build\lib\tgui-s-d.lib: CXX_STATIC_LIBRARY_LINKER__tgui_Debug _deps\tgui-build\src\CMakeFiles\tgui.dir\cmake_pch.cxx.obj _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_WINDOW_BACKEND_SFML_cxx.cxx.obj _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-25_cxx.cxx.obj _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-24_cxx.cxx.obj _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-23_cxx.cxx.obj _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-22_cxx.cxx.obj _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-21_cxx.cxx.obj _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-20_cxx.cxx.obj _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-19_cxx.cxx.obj _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-18_cxx.cxx.obj _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-17_cxx.cxx.obj _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-16_cxx.cxx.obj _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-15_cxx.cxx.obj _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-14_cxx.cxx.obj _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-13_cxx.cxx.obj _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-12_cxx.cxx.obj _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-11_cxx.cxx.obj _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-10_cxx.cxx.obj _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-9_cxx.cxx.obj _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-8_cxx.cxx.obj _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_RENDERER_BACKEND_SFML_GRAPHICS_cxx.cxx.obj _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-7_cxx.cxx.obj _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-6_cxx.cxx.obj _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-5_cxx.cxx.obj _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-4_cxx.cxx.obj _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-3_cxx.cxx.obj _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-2_cxx.cxx.obj _deps\tgui-build\src\CMakeFiles\tgui.dir\Unity\unity_batch-1_cxx.cxx.obj _deps\tgui-build\src\CMakeFiles\tgui.dir\FileDialogIconLoaderWindows.cpp.obj _deps\tgui-build\src\CMakeFiles\tgui.dir\DefaultBackendWindow.cpp.obj _deps\tgui-build\src\CMakeFiles\tgui.dir\Backend\Font\SFML-Graphics\BackendFontSFML.cpp.obj _deps\tgui-build\src\CMakeFiles\tgui.dir\Backend\SFML-Graphics.cpp.obj || _deps\sfml-build\lib\freetyped.lib _deps\sfml-build\lib\sfml-graphics-s-d.lib _deps\sfml-build\lib\sfml-system-s-d.lib _deps\sfml-build\lib\sfml-window-s-d.lib
+  LANGUAGE_COMPILE_FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -MDd -Zi
+  LINK_FLAGS = /machine:x64
+  OBJECT_DIR = _deps\tgui-build\src\CMakeFiles\tgui.dir
+  POST_BUILD = cd .
+  PRE_LINK = cd .
+  TARGET_COMPILE_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+  TARGET_FILE = _deps\tgui-build\lib\tgui-s-d.lib
+  TARGET_PDB = _deps\tgui-build\lib\tgui-s-d.pdb
+
+
+#############################################
+# Utility command for package
+
+build _deps\tgui-build\src\CMakeFiles\package.util: CUSTOM_COMMAND _deps\tgui-build\src\all
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug && "C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cpack.exe" --config ./CPackConfig.cmake"
+  DESC = Run CPack packaging tool...
+  pool = console
+  restat = 1
+
+build _deps\tgui-build\src\package: phony _deps\tgui-build\src\CMakeFiles\package.util
+
+
+#############################################
+# Utility command for package_source
+
+build _deps\tgui-build\src\CMakeFiles\package_source.util: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug && "C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cpack.exe" --config ./CPackSourceConfig.cmake C:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/CPackSourceConfig.cmake"
+  DESC = Run CPack packaging tool for source...
+  pool = console
+  restat = 1
+
+build _deps\tgui-build\src\package_source: phony _deps\tgui-build\src\CMakeFiles\package_source.util
+
+
+#############################################
+# Utility command for edit_cache
+
+build _deps\tgui-build\src\CMakeFiles\edit_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build\src && "C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo "No interactive CMake dialog available.""
+  DESC = No interactive CMake dialog available...
+  restat = 1
+
+build _deps\tgui-build\src\edit_cache: phony _deps\tgui-build\src\CMakeFiles\edit_cache.util
+
+
+#############################################
+# Utility command for rebuild_cache
+
+build _deps\tgui-build\src\CMakeFiles\rebuild_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build\src && "C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" --regenerate-during-build -SC:\Users\sarvi\OneDrive\Desktop\Quant\Pong -BC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug"
+  DESC = Running CMake to regenerate build system...
+  pool = console
+  restat = 1
+
+build _deps\tgui-build\src\rebuild_cache: phony _deps\tgui-build\src\CMakeFiles\rebuild_cache.util
+
+
+#############################################
+# Utility command for list_install_components
+
+build _deps\tgui-build\src\list_install_components: phony
+
+
+#############################################
+# Utility command for install
+
+build _deps\tgui-build\src\CMakeFiles\install.util: CUSTOM_COMMAND _deps\tgui-build\src\all
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build\src && "C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -P cmake_install.cmake"
+  DESC = Install the project...
+  pool = console
+  restat = 1
+
+build _deps\tgui-build\src\install: phony _deps\tgui-build\src\CMakeFiles\install.util
+
+
+#############################################
+# Utility command for install/local
+
+build _deps\tgui-build\src\CMakeFiles\install\local.util: CUSTOM_COMMAND _deps\tgui-build\src\all
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build\src && "C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake"
+  DESC = Installing only the local directory...
+  pool = console
+  restat = 1
+
+build _deps\tgui-build\src\install\local: phony _deps\tgui-build\src\CMakeFiles\install\local.util
+
+# =============================================================================
+# Write statements declared in CMakeLists.txt:
+# C:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-src/CMakeLists.txt
+# =============================================================================
+
+# =============================================================================
+# Object build statements for EXECUTABLE target gui-builder
+
+
+#############################################
+# Order-only phony target for gui-builder
+
+build cmake_object_order_depends_target_gui-builder: phony || cmake_object_order_depends_target_freetype cmake_object_order_depends_target_sfml-graphics cmake_object_order_depends_target_sfml-main cmake_object_order_depends_target_sfml-system cmake_object_order_depends_target_sfml-window cmake_object_order_depends_target_tgui
+
+build _deps\tgui-build\gui-builder\CMakeFiles\gui-builder.dir\src\main.cpp.obj: CXX_COMPILER__gui-builder_unscanned_Debug C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\gui-builder\src\main.cpp || cmake_object_order_depends_target_gui-builder
+  DEFINES = -DSFML_STATIC -DTGUI_STATIC
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi /W4 /permissive- /bigobj
+  INCLUDES = -IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\gui-builder\include -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\include -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\sfml-src\include -external:W0
+  OBJECT_DIR = _deps\tgui-build\gui-builder\CMakeFiles\gui-builder.dir
+  OBJECT_FILE_DIR = _deps\tgui-build\gui-builder\CMakeFiles\gui-builder.dir\src
+  TARGET_COMPILE_PDB = _deps\tgui-build\gui-builder\CMakeFiles\gui-builder.dir\
+  TARGET_PDB = bin\gui-builder.pdb
+
+build _deps\tgui-build\gui-builder\CMakeFiles\gui-builder.dir\src\Form.cpp.obj: CXX_COMPILER__gui-builder_unscanned_Debug C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\gui-builder\src\Form.cpp || cmake_object_order_depends_target_gui-builder
+  DEFINES = -DSFML_STATIC -DTGUI_STATIC
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi /W4 /permissive- /bigobj
+  INCLUDES = -IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\gui-builder\include -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\include -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\sfml-src\include -external:W0
+  OBJECT_DIR = _deps\tgui-build\gui-builder\CMakeFiles\gui-builder.dir
+  OBJECT_FILE_DIR = _deps\tgui-build\gui-builder\CMakeFiles\gui-builder.dir\src
+  TARGET_COMPILE_PDB = _deps\tgui-build\gui-builder\CMakeFiles\gui-builder.dir\
+  TARGET_PDB = bin\gui-builder.pdb
+
+build _deps\tgui-build\gui-builder\CMakeFiles\gui-builder.dir\src\GuiBuilder.cpp.obj: CXX_COMPILER__gui-builder_unscanned_Debug C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\gui-builder\src\GuiBuilder.cpp || cmake_object_order_depends_target_gui-builder
+  DEFINES = -DSFML_STATIC -DTGUI_STATIC
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi /W4 /permissive- /bigobj
+  INCLUDES = -IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\gui-builder\include -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-src\include -external:IC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\sfml-src\include -external:W0
+  OBJECT_DIR = _deps\tgui-build\gui-builder\CMakeFiles\gui-builder.dir
+  OBJECT_FILE_DIR = _deps\tgui-build\gui-builder\CMakeFiles\gui-builder.dir\src
+  TARGET_COMPILE_PDB = _deps\tgui-build\gui-builder\CMakeFiles\gui-builder.dir\
+  TARGET_PDB = bin\gui-builder.pdb
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target gui-builder
+
+
+#############################################
+# Link the executable bin\gui-builder.exe
+
+build bin\gui-builder.exe: CXX_EXECUTABLE_LINKER__gui-builder_Debug _deps\tgui-build\gui-builder\CMakeFiles\gui-builder.dir\src\main.cpp.obj _deps\tgui-build\gui-builder\CMakeFiles\gui-builder.dir\src\Form.cpp.obj _deps\tgui-build\gui-builder\CMakeFiles\gui-builder.dir\src\GuiBuilder.cpp.obj | _deps\tgui-build\lib\tgui-s-d.lib _deps\sfml-build\lib\sfml-graphics-s-d.lib _deps\sfml-build\lib\sfml-window-s-d.lib _deps\sfml-build\lib\sfml-system-s-d.lib _deps\sfml-build\lib\freetyped.lib _deps\sfml-build\lib\sfml-main-d.lib || _deps\sfml-build\lib\freetyped.lib _deps\sfml-build\lib\sfml-graphics-s-d.lib _deps\sfml-build\lib\sfml-main-d.lib _deps\sfml-build\lib\sfml-system-s-d.lib _deps\sfml-build\lib\sfml-window-s-d.lib _deps\tgui-build\lib\tgui-s-d.lib
+  FLAGS = /DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -MDd -Zi
+  LINK_FLAGS = /machine:x64 /debug /INCREMENTAL /subsystem:windows
+  LINK_LIBRARIES = _deps\tgui-build\lib\tgui-s-d.lib  _deps\sfml-build\lib\sfml-graphics-s-d.lib  _deps\sfml-build\lib\sfml-window-s-d.lib  _deps\sfml-build\lib\sfml-system-s-d.lib  opengl32.lib  winmm.lib  gdi32.lib  _deps\sfml-build\lib\freetyped.lib  _deps\sfml-build\lib\sfml-main-d.lib  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib
+  OBJECT_DIR = _deps\tgui-build\gui-builder\CMakeFiles\gui-builder.dir
+  POST_BUILD = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build\gui-builder && "C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E copy C:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/bin/gui-builder.exe C:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-src/gui-builder/ && "C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E copy_directory C:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-src/themes C:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-src/gui-builder/themes && cd /D C:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build\gui-builder && "C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E copy_directory C:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-src/gui-builder/resources C:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/bin/resources && "C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E copy_directory C:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-src/gui-builder/themes C:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/bin/themes"
+  PRE_LINK = cd .
+  TARGET_COMPILE_PDB = _deps\tgui-build\gui-builder\CMakeFiles\gui-builder.dir\
+  TARGET_FILE = bin\gui-builder.exe
+  TARGET_IMPLIB = _deps\tgui-build\gui-builder\gui-builder.lib
+  TARGET_PDB = bin\gui-builder.pdb
+
+
+#############################################
+# Utility command for package
+
+build _deps\tgui-build\gui-builder\CMakeFiles\package.util: CUSTOM_COMMAND _deps\tgui-build\gui-builder\all
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug && "C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cpack.exe" --config ./CPackConfig.cmake"
+  DESC = Run CPack packaging tool...
+  pool = console
+  restat = 1
+
+build _deps\tgui-build\gui-builder\package: phony _deps\tgui-build\gui-builder\CMakeFiles\package.util
+
+
+#############################################
+# Utility command for package_source
+
+build _deps\tgui-build\gui-builder\CMakeFiles\package_source.util: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug && "C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cpack.exe" --config ./CPackSourceConfig.cmake C:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/CPackSourceConfig.cmake"
+  DESC = Run CPack packaging tool for source...
+  pool = console
+  restat = 1
+
+build _deps\tgui-build\gui-builder\package_source: phony _deps\tgui-build\gui-builder\CMakeFiles\package_source.util
+
+
+#############################################
+# Utility command for edit_cache
+
+build _deps\tgui-build\gui-builder\CMakeFiles\edit_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build\gui-builder && "C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo "No interactive CMake dialog available.""
+  DESC = No interactive CMake dialog available...
+  restat = 1
+
+build _deps\tgui-build\gui-builder\edit_cache: phony _deps\tgui-build\gui-builder\CMakeFiles\edit_cache.util
+
+
+#############################################
+# Utility command for rebuild_cache
+
+build _deps\tgui-build\gui-builder\CMakeFiles\rebuild_cache.util: CUSTOM_COMMAND
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build\gui-builder && "C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" --regenerate-during-build -SC:\Users\sarvi\OneDrive\Desktop\Quant\Pong -BC:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug"
+  DESC = Running CMake to regenerate build system...
+  pool = console
+  restat = 1
+
+build _deps\tgui-build\gui-builder\rebuild_cache: phony _deps\tgui-build\gui-builder\CMakeFiles\rebuild_cache.util
+
+
+#############################################
+# Utility command for list_install_components
+
+build _deps\tgui-build\gui-builder\list_install_components: phony
+
+
+#############################################
+# Utility command for install
+
+build _deps\tgui-build\gui-builder\CMakeFiles\install.util: CUSTOM_COMMAND _deps\tgui-build\gui-builder\all
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build\gui-builder && "C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -P cmake_install.cmake"
+  DESC = Install the project...
+  pool = console
+  restat = 1
+
+build _deps\tgui-build\gui-builder\install: phony _deps\tgui-build\gui-builder\CMakeFiles\install.util
+
+
+#############################################
+# Utility command for install/local
+
+build _deps\tgui-build\gui-builder\CMakeFiles\install\local.util: CUSTOM_COMMAND _deps\tgui-build\gui-builder\all
+  COMMAND = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\sarvi\OneDrive\Desktop\Quant\Pong\out\build\x64-debug\_deps\tgui-build\gui-builder && "C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake"
+  DESC = Installing only the local directory...
+  pool = console
+  restat = 1
+
+build _deps\tgui-build\gui-builder\install\local: phony _deps\tgui-build\gui-builder\CMakeFiles\install\local.util
+
+# =============================================================================
 # Target aliases.
 
 build FLAC: phony _deps\sfml-build\lib\FLACd.lib
@@ -3601,6 +4224,10 @@ build FLACd.lib: phony _deps\sfml-build\lib\FLACd.lib
 build freetype: phony _deps\sfml-build\lib\freetyped.lib
 
 build freetyped.lib: phony _deps\sfml-build\lib\freetyped.lib
+
+build gui-builder: phony bin\gui-builder.exe
+
+build gui-builder.exe: phony bin\gui-builder.exe
 
 build main: phony bin\main.exe
 
@@ -3633,6 +4260,10 @@ build sfml-system-s-d.lib: phony _deps\sfml-build\lib\sfml-system-s-d.lib
 build sfml-window: phony _deps\sfml-build\lib\sfml-window-s-d.lib
 
 build sfml-window-s-d.lib: phony _deps\sfml-build\lib\sfml-window-s-d.lib
+
+build tgui: phony _deps\tgui-build\lib\tgui-s-d.lib
+
+build tgui-s-d.lib: phony _deps\tgui-build\lib\tgui-s-d.lib
 
 build vorbis: phony _deps\sfml-build\lib\vorbisd.lib
 
@@ -3757,6 +4388,27 @@ build _deps\sfml-build\src\SFML\Window\all: phony _deps\sfml-build\lib\sfml-wind
 # =============================================================================
 
 #############################################
+# Folder: C:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build
+
+build _deps\tgui-build\all: phony _deps\tgui-build\src\all _deps\tgui-build\gui-builder\all
+
+# =============================================================================
+
+#############################################
+# Folder: C:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/gui-builder
+
+build _deps\tgui-build\gui-builder\all: phony bin\gui-builder.exe
+
+# =============================================================================
+
+#############################################
+# Folder: C:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src
+
+build _deps\tgui-build\src\all: phony _deps\tgui-build\lib\tgui-s-d.lib
+
+# =============================================================================
+
+#############################################
 # Folder: C:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/vorbis-build
 
 build _deps\vorbis-build\all: phony _deps\vorbis-build\lib\all
@@ -3775,14 +4427,14 @@ build _deps\vorbis-build\lib\all: phony _deps\sfml-build\lib\vorbisd.lib _deps\s
 #############################################
 # Re-run CMake if any of its inputs changed.
 
-build build.ninja: RERUN_CMAKE | C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\BasicConfigVersion-AnyNewerVersion.cmake.in C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\BasicConfigVersion-SameMajorVersion.cmake.in C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeCInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeCXXInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeCheckCompilerFlagCommonPatterns.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeCommonLanguageInclude.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeDependentOption.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeGenericSystem.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeInitializeConfigs.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeLanguageInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakePackageConfigHelpers.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeParseArguments.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeRCInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeSystemSpecificInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeSystemSpecificInitialize.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CPack.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CPackComponent.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CTest.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CTestUseLaunchers.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckCCompilerFlag.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckCSourceCompiles.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckCXXCompilerFlag.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckCXXSourceCompiles.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckFunctionExists.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckIncludeFile.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckIncludeFileCXX.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckIncludeFiles.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckLibraryExists.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckSymbolExists.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckTypeSize.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Compiler\CMakeCommonCompilerMacros.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Compiler\MSVC-C.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Compiler\MSVC-CXX.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Compiler\MSVC.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\ExternalProject\shared_internal_commands.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\FetchContent.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\FetchContent\CMakeLists.cmake.in C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\FindGit.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\FindOpenGL.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\FindPackageHandleStandardArgs.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\FindPackageMessage.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\FindPkgConfig.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\FindThreads.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\GNUInstallDirs.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Internal\CMakeCLinkerInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Internal\CMakeCXXLinkerInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Internal\CMakeCommonLinkerInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Internal\CheckCompilerFlag.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Internal\CheckFlagCommonConfig.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Internal\CheckSourceCompiles.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-C.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-CXX.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Platform\Windows-Initialize.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC-C.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC-CXX.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Platform\Windows.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Platform\WindowsPaths.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\TestBigEndian.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\WriteBasicConfigVersionFile.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Templates\CPackConfig.cmake.in C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\CMakeLists.txt CMakeCache.txt CMakeFiles\3.31.6-msvc6\CMakeCCompiler.cmake CMakeFiles\3.31.6-msvc6\CMakeCXXCompiler.cmake CMakeFiles\3.31.6-msvc6\CMakeRCCompiler.cmake CMakeFiles\3.31.6-msvc6\CMakeSystem.cmake _deps\flac-src\CMakeLists.txt _deps\flac-src\cmake\CheckA64NEON.cmake _deps\flac-src\cmake\CheckCPUArch.cmake _deps\flac-src\cmake\UseSystemExtensions.cmake _deps\flac-src\config.cmake.h.in _deps\flac-src\flac-config.cmake.in _deps\flac-src\microbench\CMakeLists.txt _deps\flac-src\src\CMakeLists.txt _deps\flac-src\src\libFLAC\CMakeLists.txt _deps\freetype-src\CMakeLists.txt _deps\ogg-src\CMakeLists.txt _deps\ogg-src\cmake\CheckSizes.cmake _deps\ogg-src\cmake\OggConfig.cmake.in _deps\ogg-src\include\ogg\config_types.h.in _deps\ogg-src\ogg.pc.in _deps\sfml-src\CMakeLists.txt _deps\sfml-src\cmake\CompilerWarnings.cmake _deps\sfml-src\cmake\Config.cmake _deps\sfml-src\cmake\Macros.cmake _deps\sfml-src\cmake\Mesa3D.cmake _deps\sfml-src\cmake\SFMLConfig.cmake.in _deps\sfml-src\src\SFML\Audio\CMakeLists.txt _deps\sfml-src\src\SFML\Audio\Dependencies.cmake.in _deps\sfml-src\src\SFML\CMakeLists.txt _deps\sfml-src\src\SFML\Graphics\CMakeLists.txt _deps\sfml-src\src\SFML\Graphics\Dependencies.cmake.in _deps\sfml-src\src\SFML\Main\CMakeLists.txt _deps\sfml-src\src\SFML\Network\CMakeLists.txt _deps\sfml-src\src\SFML\System\CMakeLists.txt _deps\sfml-src\src\SFML\System\Dependencies.cmake.in _deps\sfml-src\src\SFML\Window\CMakeLists.txt _deps\sfml-src\src\SFML\Window\Dependencies.cmake.in _deps\vorbis-src\CMakeLists.txt _deps\vorbis-src\cmake\VorbisConfig.cmake.in _deps\vorbis-src\lib\CMakeLists.txt _deps\vorbis-src\vorbis.pc.in _deps\vorbis-src\vorbisenc.pc.in _deps\vorbis-src\vorbisfile.pc.in
+build build.ninja: RERUN_CMAKE | C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\BasicConfigVersion-AnyNewerVersion.cmake.in C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\BasicConfigVersion-SameMajorVersion.cmake.in C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeCInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeCXXInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeCheckCompilerFlagCommonPatterns.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeCommonLanguageInclude.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeDependentOption.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeGenericSystem.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeInitializeConfigs.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeLanguageInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakePackageConfigHelpers.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeParseArguments.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeRCInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeSystemSpecificInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeSystemSpecificInitialize.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CPack.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CPackComponent.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CTest.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CTestUseLaunchers.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckCCompilerFlag.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckCSourceCompiles.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckCXXCompilerFlag.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckCXXSourceCompiles.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckFunctionExists.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckIncludeFile.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckIncludeFileCXX.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckIncludeFiles.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckLibraryExists.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckSymbolExists.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckTypeSize.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Compiler\CMakeCommonCompilerMacros.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Compiler\MSVC-C.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Compiler\MSVC-CXX.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Compiler\MSVC.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\ExternalProject\shared_internal_commands.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\FetchContent.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\FetchContent\CMakeLists.cmake.in C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\FindGit.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\FindOpenGL.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\FindPackageHandleStandardArgs.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\FindPackageMessage.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\FindPkgConfig.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\FindThreads.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\GNUInstallDirs.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Internal\CMakeCLinkerInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Internal\CMakeCXXLinkerInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Internal\CMakeCommonLinkerInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Internal\CheckCompilerFlag.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Internal\CheckFlagCommonConfig.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Internal\CheckSourceCompiles.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-C.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-CXX.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Platform\Windows-Initialize.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC-C.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC-CXX.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Platform\Windows.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Platform\WindowsPaths.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\ProcessorCount.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\TestBigEndian.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\WriteBasicConfigVersionFile.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Templates\CPackConfig.cmake.in C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\CMakeLists.txt CMakeCache.txt CMakeFiles\3.31.6-msvc6\CMakeCCompiler.cmake CMakeFiles\3.31.6-msvc6\CMakeCXXCompiler.cmake CMakeFiles\3.31.6-msvc6\CMakeRCCompiler.cmake CMakeFiles\3.31.6-msvc6\CMakeSystem.cmake _deps\flac-src\CMakeLists.txt _deps\flac-src\cmake\CheckA64NEON.cmake _deps\flac-src\cmake\CheckCPUArch.cmake _deps\flac-src\cmake\UseSystemExtensions.cmake _deps\flac-src\config.cmake.h.in _deps\flac-src\flac-config.cmake.in _deps\flac-src\microbench\CMakeLists.txt _deps\flac-src\src\CMakeLists.txt _deps\flac-src\src\libFLAC\CMakeLists.txt _deps\freetype-src\CMakeLists.txt _deps\ogg-src\CMakeLists.txt _deps\ogg-src\cmake\CheckSizes.cmake _deps\ogg-src\cmake\OggConfig.cmake.in _deps\ogg-src\include\ogg\config_types.h.in _deps\ogg-src\ogg.pc.in _deps\sfml-src\CMakeLists.txt _deps\sfml-src\cmake\CompilerWarnings.cmake _deps\sfml-src\cmake\Config.cmake _deps\sfml-src\cmake\Macros.cmake _deps\sfml-src\cmake\Mesa3D.cmake _deps\sfml-src\cmake\SFMLConfig.cmake.in _deps\sfml-src\src\SFML\Audio\CMakeLists.txt _deps\sfml-src\src\SFML\Audio\Dependencies.cmake.in _deps\sfml-src\src\SFML\CMakeLists.txt _deps\sfml-src\src\SFML\Graphics\CMakeLists.txt _deps\sfml-src\src\SFML\Graphics\Dependencies.cmake.in _deps\sfml-src\src\SFML\Main\CMakeLists.txt _deps\sfml-src\src\SFML\Network\CMakeLists.txt _deps\sfml-src\src\SFML\System\CMakeLists.txt _deps\sfml-src\src\SFML\System\Dependencies.cmake.in _deps\sfml-src\src\SFML\Window\CMakeLists.txt _deps\sfml-src\src\SFML\Window\Dependencies.cmake.in _deps\tgui-src\CMakeLists.txt _deps\tgui-src\cmake\Config.cmake _deps\tgui-src\cmake\Dependencies.cmake _deps\tgui-src\cmake\Macros.cmake _deps\tgui-src\cmake\TGUIConfig.cmake.in _deps\tgui-src\gui-builder\CMakeLists.txt _deps\tgui-src\include\TGUI\Config.hpp.in _deps\tgui-src\src\Backend\CMakeLists.txt _deps\tgui-src\src\CMakeLists.txt _deps\vorbis-src\CMakeLists.txt _deps\vorbis-src\cmake\VorbisConfig.cmake.in _deps\vorbis-src\lib\CMakeLists.txt _deps\vorbis-src\vorbis.pc.in _deps\vorbis-src\vorbisenc.pc.in _deps\vorbis-src\vorbisfile.pc.in
   pool = console
 
 
 #############################################
 # A missing CMake input file is not an error.
 
-build C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\BasicConfigVersion-AnyNewerVersion.cmake.in C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\BasicConfigVersion-SameMajorVersion.cmake.in C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeCInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeCXXInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeCheckCompilerFlagCommonPatterns.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeCommonLanguageInclude.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeDependentOption.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeGenericSystem.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeInitializeConfigs.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeLanguageInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakePackageConfigHelpers.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeParseArguments.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeRCInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeSystemSpecificInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeSystemSpecificInitialize.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CPack.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CPackComponent.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CTest.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CTestUseLaunchers.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckCCompilerFlag.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckCSourceCompiles.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckCXXCompilerFlag.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckCXXSourceCompiles.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckFunctionExists.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckIncludeFile.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckIncludeFileCXX.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckIncludeFiles.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckLibraryExists.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckSymbolExists.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckTypeSize.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Compiler\CMakeCommonCompilerMacros.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Compiler\MSVC-C.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Compiler\MSVC-CXX.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Compiler\MSVC.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\ExternalProject\shared_internal_commands.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\FetchContent.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\FetchContent\CMakeLists.cmake.in C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\FindGit.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\FindOpenGL.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\FindPackageHandleStandardArgs.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\FindPackageMessage.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\FindPkgConfig.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\FindThreads.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\GNUInstallDirs.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Internal\CMakeCLinkerInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Internal\CMakeCXXLinkerInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Internal\CMakeCommonLinkerInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Internal\CheckCompilerFlag.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Internal\CheckFlagCommonConfig.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Internal\CheckSourceCompiles.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-C.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-CXX.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Platform\Windows-Initialize.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC-C.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC-CXX.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Platform\Windows.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Platform\WindowsPaths.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\TestBigEndian.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\WriteBasicConfigVersionFile.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Templates\CPackConfig.cmake.in C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\CMakeLists.txt CMakeCache.txt CMakeFiles\3.31.6-msvc6\CMakeCCompiler.cmake CMakeFiles\3.31.6-msvc6\CMakeCXXCompiler.cmake CMakeFiles\3.31.6-msvc6\CMakeRCCompiler.cmake CMakeFiles\3.31.6-msvc6\CMakeSystem.cmake _deps\flac-src\CMakeLists.txt _deps\flac-src\cmake\CheckA64NEON.cmake _deps\flac-src\cmake\CheckCPUArch.cmake _deps\flac-src\cmake\UseSystemExtensions.cmake _deps\flac-src\config.cmake.h.in _deps\flac-src\flac-config.cmake.in _deps\flac-src\microbench\CMakeLists.txt _deps\flac-src\src\CMakeLists.txt _deps\flac-src\src\libFLAC\CMakeLists.txt _deps\freetype-src\CMakeLists.txt _deps\ogg-src\CMakeLists.txt _deps\ogg-src\cmake\CheckSizes.cmake _deps\ogg-src\cmake\OggConfig.cmake.in _deps\ogg-src\include\ogg\config_types.h.in _deps\ogg-src\ogg.pc.in _deps\sfml-src\CMakeLists.txt _deps\sfml-src\cmake\CompilerWarnings.cmake _deps\sfml-src\cmake\Config.cmake _deps\sfml-src\cmake\Macros.cmake _deps\sfml-src\cmake\Mesa3D.cmake _deps\sfml-src\cmake\SFMLConfig.cmake.in _deps\sfml-src\src\SFML\Audio\CMakeLists.txt _deps\sfml-src\src\SFML\Audio\Dependencies.cmake.in _deps\sfml-src\src\SFML\CMakeLists.txt _deps\sfml-src\src\SFML\Graphics\CMakeLists.txt _deps\sfml-src\src\SFML\Graphics\Dependencies.cmake.in _deps\sfml-src\src\SFML\Main\CMakeLists.txt _deps\sfml-src\src\SFML\Network\CMakeLists.txt _deps\sfml-src\src\SFML\System\CMakeLists.txt _deps\sfml-src\src\SFML\System\Dependencies.cmake.in _deps\sfml-src\src\SFML\Window\CMakeLists.txt _deps\sfml-src\src\SFML\Window\Dependencies.cmake.in _deps\vorbis-src\CMakeLists.txt _deps\vorbis-src\cmake\VorbisConfig.cmake.in _deps\vorbis-src\lib\CMakeLists.txt _deps\vorbis-src\vorbis.pc.in _deps\vorbis-src\vorbisenc.pc.in _deps\vorbis-src\vorbisfile.pc.in: phony
+build C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\BasicConfigVersion-AnyNewerVersion.cmake.in C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\BasicConfigVersion-SameMajorVersion.cmake.in C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeCInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeCXXInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeCheckCompilerFlagCommonPatterns.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeCommonLanguageInclude.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeDependentOption.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeGenericSystem.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeInitializeConfigs.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeLanguageInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakePackageConfigHelpers.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeParseArguments.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeRCInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeSystemSpecificInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CMakeSystemSpecificInitialize.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CPack.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CPackComponent.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CTest.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CTestUseLaunchers.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckCCompilerFlag.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckCSourceCompiles.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckCXXCompilerFlag.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckCXXSourceCompiles.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckFunctionExists.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckIncludeFile.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckIncludeFileCXX.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckIncludeFiles.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckLibraryExists.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckSymbolExists.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\CheckTypeSize.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Compiler\CMakeCommonCompilerMacros.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Compiler\MSVC-C.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Compiler\MSVC-CXX.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Compiler\MSVC.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\ExternalProject\shared_internal_commands.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\FetchContent.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\FetchContent\CMakeLists.cmake.in C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\FindGit.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\FindOpenGL.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\FindPackageHandleStandardArgs.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\FindPackageMessage.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\FindPkgConfig.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\FindThreads.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\GNUInstallDirs.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Internal\CMakeCLinkerInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Internal\CMakeCXXLinkerInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Internal\CMakeCommonLinkerInformation.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Internal\CheckCompilerFlag.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Internal\CheckFlagCommonConfig.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Internal\CheckSourceCompiles.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-C.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC-CXX.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Platform\Linker\Windows-MSVC.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Platform\Windows-Initialize.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC-C.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC-CXX.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Platform\Windows-MSVC.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Platform\Windows.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\Platform\WindowsPaths.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\ProcessorCount.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\TestBigEndian.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Modules\WriteBasicConfigVersionFile.cmake C$:\Program$ Files\Microsoft$ Visual$ Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.31\Templates\CPackConfig.cmake.in C$:\Users\sarvi\OneDrive\Desktop\Quant\Pong\CMakeLists.txt CMakeCache.txt CMakeFiles\3.31.6-msvc6\CMakeCCompiler.cmake CMakeFiles\3.31.6-msvc6\CMakeCXXCompiler.cmake CMakeFiles\3.31.6-msvc6\CMakeRCCompiler.cmake CMakeFiles\3.31.6-msvc6\CMakeSystem.cmake _deps\flac-src\CMakeLists.txt _deps\flac-src\cmake\CheckA64NEON.cmake _deps\flac-src\cmake\CheckCPUArch.cmake _deps\flac-src\cmake\UseSystemExtensions.cmake _deps\flac-src\config.cmake.h.in _deps\flac-src\flac-config.cmake.in _deps\flac-src\microbench\CMakeLists.txt _deps\flac-src\src\CMakeLists.txt _deps\flac-src\src\libFLAC\CMakeLists.txt _deps\freetype-src\CMakeLists.txt _deps\ogg-src\CMakeLists.txt _deps\ogg-src\cmake\CheckSizes.cmake _deps\ogg-src\cmake\OggConfig.cmake.in _deps\ogg-src\include\ogg\config_types.h.in _deps\ogg-src\ogg.pc.in _deps\sfml-src\CMakeLists.txt _deps\sfml-src\cmake\CompilerWarnings.cmake _deps\sfml-src\cmake\Config.cmake _deps\sfml-src\cmake\Macros.cmake _deps\sfml-src\cmake\Mesa3D.cmake _deps\sfml-src\cmake\SFMLConfig.cmake.in _deps\sfml-src\src\SFML\Audio\CMakeLists.txt _deps\sfml-src\src\SFML\Audio\Dependencies.cmake.in _deps\sfml-src\src\SFML\CMakeLists.txt _deps\sfml-src\src\SFML\Graphics\CMakeLists.txt _deps\sfml-src\src\SFML\Graphics\Dependencies.cmake.in _deps\sfml-src\src\SFML\Main\CMakeLists.txt _deps\sfml-src\src\SFML\Network\CMakeLists.txt _deps\sfml-src\src\SFML\System\CMakeLists.txt _deps\sfml-src\src\SFML\System\Dependencies.cmake.in _deps\sfml-src\src\SFML\Window\CMakeLists.txt _deps\sfml-src\src\SFML\Window\Dependencies.cmake.in _deps\tgui-src\CMakeLists.txt _deps\tgui-src\cmake\Config.cmake _deps\tgui-src\cmake\Dependencies.cmake _deps\tgui-src\cmake\Macros.cmake _deps\tgui-src\cmake\TGUIConfig.cmake.in _deps\tgui-src\gui-builder\CMakeLists.txt _deps\tgui-src\include\TGUI\Config.hpp.in _deps\tgui-src\src\Backend\CMakeLists.txt _deps\tgui-src\src\CMakeLists.txt _deps\vorbis-src\CMakeLists.txt _deps\vorbis-src\cmake\VorbisConfig.cmake.in _deps\vorbis-src\lib\CMakeLists.txt _deps\vorbis-src\vorbis.pc.in _deps\vorbis-src\vorbisenc.pc.in _deps\vorbis-src\vorbisfile.pc.in: phony
 
 
 #############################################

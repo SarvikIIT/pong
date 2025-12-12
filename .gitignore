@@ -2,6 +2,7 @@
 *.d
 *.github
 *.vs
+*.git
 
 # Compiled Object files
 *.slo
