@@ -1,0 +1,2609 @@
+{
+	"archive" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "/machine:x64",
+				"role" : "flags"
+			}
+		]
+	},
+	"artifacts" : 
+	[
+		{
+			"path" : "_deps/tgui-build/lib/tgui-s-d.lib"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"target_link_libraries",
+			"tgui_add_dependency_sfml",
+			"include",
+			"target_compile_options",
+			"tgui_set_global_compile_flags",
+			"target_compile_definitions",
+			"target_include_directories",
+			"target_precompile_headers",
+			"target_sources"
+		],
+		"files" : 
+		[
+			"out/build/x64-debug/_deps/tgui-src/src/CMakeLists.txt",
+			"out/build/x64-debug/_deps/tgui-src/cmake/Dependencies.cmake",
+			"out/build/x64-debug/_deps/tgui-src/src/Backend/CMakeLists.txt",
+			"out/build/x64-debug/_deps/tgui-src/cmake/Macros.cmake"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 438,
+				"parent" : 0
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 524,
+				"parent" : 0
+			},
+			{
+				"file" : 2,
+				"parent" : 2
+			},
+			{
+				"command" : 2,
+				"file" : 2,
+				"line" : 187,
+				"parent" : 3
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 100,
+				"parent" : 4
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 535,
+				"parent" : 0
+			},
+			{
+				"command" : 4,
+				"file" : 3,
+				"line" : 50,
+				"parent" : 6
+			},
+			{
+				"command" : 6,
+				"file" : 0,
+				"line" : 532,
+				"parent" : 0
+			},
+			{
+				"command" : 7,
+				"file" : 0,
+				"line" : 545,
+				"parent" : 0
+			},
+			{
+				"command" : 8,
+				"file" : 0,
+				"line" : 633,
+				"parent" : 0
+			},
+			{
+				"command" : 9,
+				"file" : 0,
+				"line" : 455,
+				"parent" : 0
+			},
+			{
+				"command" : 9,
+				"file" : 0,
+				"line" : 456,
+				"parent" : 0
+			},
+			{
+				"command" : 9,
+				"file" : 2,
+				"line" : 232,
+				"parent" : 3
+			},
+			{
+				"command" : 9,
+				"file" : 2,
+				"line" : 267,
+				"parent" : 3
+			},
+			{
+				"command" : 9,
+				"file" : 2,
+				"line" : 327,
+				"parent" : 3
+			},
+			{
+				"command" : 9,
+				"file" : 2,
+				"line" : 345,
+				"parent" : 3
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "/DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi"
+				},
+				{
+					"backtrace" : 7,
+					"fragment" : "/W4"
+				},
+				{
+					"backtrace" : 7,
+					"fragment" : "/permissive-"
+				},
+				{
+					"fragment" : "/YcC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx /FpC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/./cmake_pch.cxx.pch /FIC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 5,
+					"define" : "SFML_STATIC"
+				},
+				{
+					"backtrace" : 8,
+					"define" : "TGUI_STATIC"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 9,
+					"path" : "C:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-src/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "C:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/sfml-src/include"
+				}
+			],
+			"language" : "CXX",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					5
+				],
+				"standard" : "17"
+			},
+			"precompileHeaders" : 
+			[
+				{
+					"backtrace" : 10,
+					"header" : "C:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-src/include/TGUI/Widget.hpp"
+				}
+			],
+			"sourceIndexes" : 
+			[
+				0
+			]
+		},
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "/DWIN32 /D_WINDOWS /EHsc /Ob0 /Od /RTC1 -std:c++17 -MDd -Zi"
+				},
+				{
+					"backtrace" : 7,
+					"fragment" : "/W4"
+				},
+				{
+					"backtrace" : 7,
+					"fragment" : "/permissive-"
+				},
+				{
+					"fragment" : "/YuC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx /FpC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/./cmake_pch.cxx.pch /FIC:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 5,
+					"define" : "SFML_STATIC"
+				},
+				{
+					"backtrace" : 8,
+					"define" : "TGUI_STATIC"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 9,
+					"path" : "C:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-src/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "C:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/sfml-src/include"
+				}
+			],
+			"language" : "CXX",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					5
+				],
+				"standard" : "17"
+			},
+			"precompileHeaders" : 
+			[
+				{
+					"backtrace" : 10,
+					"header" : "C:/Users/sarvi/OneDrive/Desktop/Quant/Pong/out/build/x64-debug/_deps/tgui-src/include/TGUI/Widget.hpp"
+				}
+			],
+			"sourceIndexes" : 
+			[
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15,
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22,
+				23,
+				24,
+				25,
+				26,
+				27,
+				152,
+				153,
+				368,
+				369
+			]
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 5,
+			"id" : "sfml-system::@8cb1db2982443611e568"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "sfml-window::@5730451e331e3690ae65"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "freetype::@d06f9f5ffc3cc0b4bd77"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "sfml-graphics::@98af38147d5fa7e70f61"
+		}
+	],
+	"id" : "tgui::@7ff40f00f554a102e291",
+	"name" : "tgui",
+	"nameOnDisk" : "tgui-s-d.lib",
+	"paths" : 
+	{
+		"build" : "_deps/tgui-build/src",
+		"source" : "out/build/x64-debug/_deps/tgui-src/src"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15,
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22,
+				23,
+				24,
+				25,
+				26,
+				27,
+				28,
+				29,
+				30,
+				31,
+				32,
+				33,
+				34,
+				35,
+				36,
+				37,
+				38,
+				39,
+				40,
+				41,
+				42,
+				43,
+				44,
+				45,
+				46,
+				47,
+				48,
+				49,
+				50,
+				51,
+				52,
+				53,
+				54,
+				55,
+				56,
+				57,
+				58,
+				59,
+				60,
+				61,
+				62,
+				63,
+				64,
+				65,
+				66,
+				67,
+				68,
+				69,
+				70,
+				71,
+				72,
+				73,
+				74,
+				75,
+				76,
+				77,
+				78,
+				79,
+				80,
+				81,
+				82,
+				83,
+				84,
+				85,
+				86,
+				87,
+				88,
+				89,
+				90,
+				91,
+				92,
+				93,
+				94,
+				95,
+				96,
+				97,
+				98,
+				99,
+				100,
+				101,
+				102,
+				103,
+				104,
+				105,
+				106,
+				107,
+				108,
+				109,
+				110,
+				111,
+				112,
+				113,
+				114,
+				115,
+				116,
+				117,
+				118,
+				119,
+				120,
+				121,
+				122,
+				123,
+				124,
+				125,
+				126,
+				127,
+				128,
+				129,
+				130,
+				131,
+				132,
+				133,
+				134,
+				135,
+				136,
+				137,
+				138,
+				139,
+				140,
+				141,
+				142,
+				143,
+				144,
+				145,
+				146,
+				147,
+				148,
+				149,
+				150,
+				151,
+				152,
+				153,
+				362,
+				363,
+				364,
+				365,
+				366,
+				367,
+				368,
+				369
+			]
+		},
+		{
+			"name" : "Header Files",
+			"sourceIndexes" : 
+			[
+				154,
+				155,
+				156,
+				157,
+				158,
+				159,
+				160,
+				161,
+				162,
+				163,
+				164,
+				165,
+				166,
+				167,
+				168,
+				169,
+				170,
+				171,
+				172,
+				173,
+				174,
+				175,
+				176,
+				177,
+				178,
+				179,
+				180,
+				181,
+				182,
+				183,
+				184,
+				185,
+				186,
+				187,
+				188,
+				189,
+				190,
+				191,
+				192,
+				193,
+				194,
+				195,
+				196,
+				197,
+				198,
+				199,
+				200,
+				201,
+				202,
+				203,
+				204,
+				205,
+				206,
+				207,
+				208,
+				209,
+				210,
+				211,
+				212,
+				213,
+				214,
+				215,
+				216,
+				217,
+				218,
+				219,
+				220,
+				221,
+				222,
+				223,
+				224,
+				225,
+				226,
+				227,
+				228,
+				229,
+				230,
+				231,
+				232,
+				233,
+				234,
+				235,
+				236,
+				237,
+				238,
+				239,
+				240,
+				241,
+				242,
+				243,
+				244,
+				245,
+				246,
+				247,
+				248,
+				249,
+				250,
+				251,
+				252,
+				253,
+				254,
+				255,
+				256,
+				257,
+				258,
+				259,
+				260,
+				261,
+				262,
+				263,
+				264,
+				265,
+				266,
+				267,
+				268,
+				269,
+				270,
+				271,
+				272,
+				273,
+				274,
+				275,
+				276,
+				277,
+				278,
+				279,
+				280,
+				281,
+				282,
+				283,
+				284,
+				285,
+				286,
+				287,
+				288,
+				289,
+				290,
+				291,
+				292,
+				293,
+				294,
+				295,
+				296,
+				297,
+				298,
+				299,
+				300,
+				301,
+				302,
+				303,
+				304,
+				305,
+				306,
+				307,
+				308,
+				309,
+				310,
+				311,
+				312,
+				313,
+				314,
+				315,
+				316,
+				317,
+				318,
+				319,
+				320,
+				321,
+				322,
+				323,
+				324,
+				325,
+				326,
+				327,
+				328,
+				329,
+				330,
+				331,
+				332,
+				333,
+				334,
+				335,
+				336,
+				337,
+				338,
+				339,
+				340,
+				341,
+				342,
+				343,
+				344,
+				345,
+				346,
+				347,
+				348,
+				349,
+				350,
+				351,
+				352,
+				353,
+				354,
+				355,
+				356,
+				357,
+				358,
+				359,
+				360,
+				361
+			]
+		},
+		{
+			"name" : "Precompile Header File",
+			"sourceIndexes" : 
+			[
+				370
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 0,
+			"path" : "out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.cxx",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 1,
+			"path" : "out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/Unity/unity_WINDOW_BACKEND_SFML_cxx.cxx",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 1,
+			"path" : "out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/Unity/unity_batch-25_cxx.cxx",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 1,
+			"path" : "out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/Unity/unity_batch-24_cxx.cxx",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 1,
+			"path" : "out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/Unity/unity_batch-23_cxx.cxx",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 1,
+			"path" : "out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/Unity/unity_batch-22_cxx.cxx",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 1,
+			"path" : "out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/Unity/unity_batch-21_cxx.cxx",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 1,
+			"path" : "out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/Unity/unity_batch-20_cxx.cxx",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 1,
+			"path" : "out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/Unity/unity_batch-19_cxx.cxx",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 1,
+			"path" : "out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/Unity/unity_batch-18_cxx.cxx",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 1,
+			"path" : "out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/Unity/unity_batch-17_cxx.cxx",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 1,
+			"path" : "out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/Unity/unity_batch-16_cxx.cxx",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 1,
+			"path" : "out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/Unity/unity_batch-15_cxx.cxx",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 1,
+			"path" : "out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/Unity/unity_batch-14_cxx.cxx",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 1,
+			"path" : "out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/Unity/unity_batch-13_cxx.cxx",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 1,
+			"path" : "out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/Unity/unity_batch-12_cxx.cxx",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 1,
+			"path" : "out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/Unity/unity_batch-11_cxx.cxx",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 1,
+			"path" : "out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/Unity/unity_batch-10_cxx.cxx",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 1,
+			"path" : "out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/Unity/unity_batch-9_cxx.cxx",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 1,
+			"path" : "out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/Unity/unity_batch-8_cxx.cxx",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 1,
+			"path" : "out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/Unity/unity_RENDERER_BACKEND_SFML_GRAPHICS_cxx.cxx",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 1,
+			"path" : "out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/Unity/unity_batch-7_cxx.cxx",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 1,
+			"path" : "out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/Unity/unity_batch-6_cxx.cxx",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 1,
+			"path" : "out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/Unity/unity_batch-5_cxx.cxx",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 1,
+			"path" : "out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/Unity/unity_batch-4_cxx.cxx",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 1,
+			"path" : "out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/Unity/unity_batch-3_cxx.cxx",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 1,
+			"path" : "out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/Unity/unity_batch-2_cxx.cxx",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"compileGroupIndex" : 1,
+			"path" : "out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/Unity/unity_batch-1_cxx.cxx",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Animation.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Base64.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Color.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Components.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Container.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Cursor.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/CustomWidgetForBindings.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/FileDialogIconLoader.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Filesystem.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Font.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Global.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Layout.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/ObjectConverter.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Sprite.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Signal.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/String.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/SignalManager.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/SubwidgetContainer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/SvgImage.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/TextStyle.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Text.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Texture.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/TextureManager.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Timer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/ToolTip.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Transform.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/TwoFingerScrollDetect.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widget.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/WindowsIMM.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Backend/Font/BackendFont.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Backend/Renderer/BackendRenderTarget.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Backend/Renderer/BackendText.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Backend/Renderer/BackendTexture.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Backend/Window/Backend.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Backend/Window/BackendGui.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Loading/DataIO.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Loading/Deserializer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Loading/ImageLoader.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Loading/Serializer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Loading/Theme.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Loading/ThemeLoader.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Loading/WidgetFactory.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Renderers/BoxLayoutRenderer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Renderers/ButtonRenderer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Renderers/ChatBoxRenderer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Renderers/ChildWindowRenderer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Renderers/ColorPickerRenderer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Renderers/ComboBoxRenderer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Renderers/EditBoxRenderer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Renderers/FileDialogRenderer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Renderers/GroupRenderer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Renderers/KnobRenderer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Renderers/LabelRenderer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Renderers/ListBoxRenderer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Renderers/ListViewRenderer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Renderers/MenuBarRenderer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Renderers/MenuWidgetBaseRenderer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Renderers/MessageBoxRenderer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Renderers/PanelRenderer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Renderers/PanelListBoxRenderer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Renderers/PictureRenderer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Renderers/ProgressBarRenderer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Renderers/RadioButtonRenderer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Renderers/RangeSliderRenderer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Renderers/ScrollablePanelRenderer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Renderers/ScrollbarRenderer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Renderers/SeparatorLineRenderer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Renderers/SliderRenderer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Renderers/SpinButtonRenderer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Renderers/SplitContainerRenderer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Renderers/TabsRenderer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Renderers/TextAreaRenderer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Renderers/TreeViewRenderer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Renderers/WidgetRenderer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/BitmapButton.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/BoxLayout.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/BoxLayoutRatios.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/Button.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/ButtonBase.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/CanvasBase.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/ChatBox.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/CheckBox.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/ChildWindow.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/ClickableWidget.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/ColorPicker.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/ComboBox.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/ContextMenu.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/EditBox.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/EditBoxSlider.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/FileDialog.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/Group.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/Grid.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/GrowHorizontalLayout.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/GrowVerticalLayout.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/HorizontalLayout.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/HorizontalWrap.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/Knob.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/Label.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/ListBox.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/ListView.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/MenuBar.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/MenuWidgetBase.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/MessageBox.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/Panel.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/PanelListBox.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/Picture.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/ProgressBar.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/RadioButton.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/RadioButtonGroup.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/RangeSlider.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/RichTextLabel.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/ScrollablePanel.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/Scrollbar.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/SeparatorLine.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/Slider.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/SpinButton.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/SpinControl.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/SplitContainer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/Tabs.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/TabContainer.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/TextArea.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/ToggleButton.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/TreeView.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Widgets/VerticalLayout.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"compileGroupIndex" : 1,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/FileDialogIconLoaderWindows.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 11,
+			"compileGroupIndex" : 1,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/DefaultBackendWindow.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/AbsoluteOrRelativeValue.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/AllWidgets.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Animation.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Any.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Base64.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Color.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Components.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Config.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Container.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/CopiedPtr.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/CopiedSharedPtr.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Core.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Cursor.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/CustomWidgetForBindings.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/DefaultBackendWindow.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/DefaultFont.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Duration.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Event.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Exception.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/FileDialogIconLoader.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Filesystem.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Font.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Global.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Keyboard.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Layout.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/ObjectConverter.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Optional.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Outline.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Rect.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/RelFloatRect.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/RendererDefines.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/RenderStates.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Signal.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/SignalManager.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Sprite.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/String.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/StringView.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/SubwidgetContainer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/SvgImage.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Text.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/TextStyle.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/TextureData.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Texture.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/TextureManager.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/TGUI.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Timer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/ToolTip.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Transform.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/TwoFingerScrollDetect.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Utf.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Variant.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Vector2.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Vertex.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widget.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/WindowsIMM.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/raylib.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/SFML-OpenGL3.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/SDL-TTF-OpenGL3.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/SDL-GPU.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/SDL-Renderer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/GLFW-OpenGL3.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/GLFW-GLES2.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/SDL-GLES2.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/SDL-TTF-GLES2.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/SDL-OpenGL3.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/SFML-Graphics.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Renderer/BackendTexture.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Renderer/BackendText.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Renderer/BackendRenderTarget.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Renderer/BackendRenderer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Renderer/OpenGL.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Renderer/GLES2/CanvasGLES2.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Renderer/GLES2/BackendTextureGLES2.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Renderer/GLES2/BackendRendererGLES2.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Renderer/GLES2/BackendRenderTargetGLES2.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Renderer/SDL_GPU/BackendTextureSDLGPU.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Renderer/SDL_GPU/CanvasSDLGPU.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Renderer/SDL_GPU/BackendRendererSDLGPU.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Renderer/SDL_GPU/BackendRenderTargetSDLGPU.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Renderer/SDL_Renderer/BackendTextureSDL.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Renderer/SDL_Renderer/CanvasSDL.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Renderer/SDL_Renderer/BackendRendererSDL.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Renderer/SDL_Renderer/BackendRenderTargetSDL.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Renderer/SFML-Graphics/BackendRenderTargetSFML.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Renderer/SFML-Graphics/BackendRendererSFML.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Renderer/SFML-Graphics/BackendTextureSFML.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Renderer/SFML-Graphics/CanvasSFML.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Renderer/Raylib/BackendTextureRaylib.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Renderer/Raylib/BackendRendererRaylib.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Renderer/Raylib/CanvasRaylib.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Renderer/Raylib/BackendRenderTargetRaylib.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Renderer/OpenGL3/BackendRendererOpenGL3.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Renderer/OpenGL3/CanvasOpenGL3.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Renderer/OpenGL3/BackendTextureOpenGL3.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Renderer/OpenGL3/BackendRenderTargetOpenGL3.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Window/BackendGui.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Window/Backend.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Window/Raylib/BackendRaylib.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Window/Raylib/BackendGuiRaylib.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Window/SDL/BackendSDL.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Window/SDL/BackendGuiSDL.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Window/SFML/BackendGuiSFML.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Window/SFML/BackendSFML.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Window/GLFW/BackendGLFW.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Window/GLFW/BackendGuiGLFW.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Font/BackendFontFactory.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Font/BackendFont.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Font/SDL_ttf/BackendFontSDLttf.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Font/SFML-Graphics/BackendFontSFML.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Font/Raylib/BackendFontRaylib.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Backend/Font/FreeType/BackendFontFreeType.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Loading/DataIO.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Loading/Deserializer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Loading/ImageLoader.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Loading/Serializer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Loading/Theme.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Loading/ThemeLoader.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Loading/WidgetFactory.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Renderers/BoxLayoutRenderer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Renderers/ButtonRenderer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Renderers/ChatBoxRenderer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Renderers/CheckBoxRenderer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Renderers/ChildWindowRenderer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Renderers/ColorPickerRenderer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Renderers/ComboBoxRenderer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Renderers/ContextMenuRenderer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Renderers/EditBoxRenderer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Renderers/FileDialogRenderer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Renderers/GroupRenderer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Renderers/KnobRenderer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Renderers/LabelRenderer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Renderers/ListBoxRenderer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Renderers/ListViewRenderer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Renderers/MenuBarRenderer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Renderers/MenuWidgetBaseRenderer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Renderers/MessageBoxRenderer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Renderers/PanelListBoxRenderer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Renderers/PanelRenderer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Renderers/PictureRenderer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Renderers/ProgressBarRenderer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Renderers/RadioButtonRenderer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Renderers/RangeSliderRenderer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Renderers/ScrollablePanelRenderer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Renderers/ScrollbarRenderer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Renderers/SeparatorLineRenderer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Renderers/SliderRenderer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Renderers/SpinButtonRenderer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Renderers/SplitContainerRenderer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Renderers/TabsRenderer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Renderers/TextAreaRenderer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Renderers/TextBoxRenderer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Renderers/TreeViewRenderer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Renderers/WidgetRenderer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/BitmapButton.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/BoxLayout.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/BoxLayoutRatios.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/ButtonBase.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/Button.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/CanvasBase.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/ChatBox.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/CheckBox.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/ChildWindow.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/ClickableWidget.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/ColorPicker.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/ComboBox.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/ContextMenu.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/EditBox.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/EditBoxSlider.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/FileDialog.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/Grid.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/Group.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/GrowHorizontalLayout.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/GrowVerticalLayout.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/HorizontalLayout.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/HorizontalWrap.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/Knob.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/Label.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/ListBox.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/ListView.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/MenuBar.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/MenuWidgetBase.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/MessageBox.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/Panel.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/PanelListBox.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/Picture.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/ProgressBar.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/RadioButtonGroup.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/RadioButton.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/RangeSlider.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/RichTextLabel.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/ScrollablePanel.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/Scrollbar.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/SeparatorLine.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/Slider.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/SpinButton.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/SpinControl.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/SplitContainer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/TabContainer.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/Tabs.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/TextArea.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/ToggleButton.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/TreeView.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/Widgets/VerticalLayout.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/extlibs/IncludeNanoSVG.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/extlibs/IncludeSDL.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/extlibs/IncludeStbImage.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/extlibs/IncludeStbImageWrite.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 12,
+			"path" : "out/build/x64-debug/_deps/tgui-src/include/TGUI/extlibs/IncludeWindows.hpp",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 13,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Backend/Window/SFML/BackendGuiSFML.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 13,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Backend/Window/SFML/BackendSFML.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 14,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Backend/Renderer/SFML-Graphics/BackendRendererSFML.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 14,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Backend/Renderer/SFML-Graphics/BackendRenderTargetSFML.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 14,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Backend/Renderer/SFML-Graphics/BackendTextureSFML.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 14,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Backend/Renderer/SFML-Graphics/CanvasSFML.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 15,
+			"compileGroupIndex" : 1,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Backend/Font/SFML-Graphics/BackendFontSFML.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 16,
+			"compileGroupIndex" : 1,
+			"path" : "out/build/x64-debug/_deps/tgui-src/src/Backend/SFML-Graphics.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"path" : "out/build/x64-debug/_deps/tgui-build/src/CMakeFiles/tgui.dir/cmake_pch.hxx",
+			"sourceGroupIndex" : 2
+		}
+	],
+	"type" : "STATIC_LIBRARY"
+}
