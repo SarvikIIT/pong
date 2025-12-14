@@ -22,13 +22,41 @@ A classic Pong game built with C++ , SFML and TGUI. Made this in about 3 hours a
 
 ## Building
 
-Uses CMake. The dependencies are automatically fetched during build.
+This project uses the Zig build system.
+
+### Prerequisites
+
+**Install Zig:**
+- Download from [ziglang.org/download](https://ziglang.org/download/)
+- Or use your package manager:
+  - Linux: See [Zig installation guide](https://github.com/ziglang/zig/wiki/Install-Zig-from-a-Package-Manager)
+
+**Install Dependencies:**
+
+You need to have SFML 3.0+ and TGUI 1.x installed on your system.
+
+
+**Linux (Ubuntu/Debian):**
+```bash
+sudo apt-get install libsfml-dev libtgui-dev
+```
+
+**Arch Linux:**
+```bash
+sudo pacman -S sfml tgui
+```
+
+### Build and Run
 
 ```bash
-mkdir build
-cd build
-cmake ..
-cmake --build .
+# Build the project
+zig build
+
+# Run the game
+zig build run
+
+# Or run the executable directly
+./zig-out/bin/pong
 ```
 
 ## License
