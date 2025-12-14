@@ -42,3 +42,20 @@
 
 # debug information files
 *.dwo
+
+# Build directories
+out/
+build/
+cmake-build-*/
+.vs/
+.vscode/
+
+# CMake files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Ninja files
+.ninja_deps
+.ninja_log
