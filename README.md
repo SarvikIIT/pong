@@ -1,6 +1,6 @@
 # Pong Game
 
-A classic Pong game built with C++ and SFML. Made this in about 3 hours as a quick project.
+A classic Pong game built with C++,SFML and TGUI. Made this in about 3 hours as a quick project.
 
 ## Features
 
