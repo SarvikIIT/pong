@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "_deps/tgui-build/gui-builder",
+		"source" : "out/build/x64-debug/_deps/tgui-src/gui-builder"
+	}
+}
